@@ -1,0 +1,47 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+backend/venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads - keep structure but ignore content
+backend/uploads/students/*.jpg
+backend/uploads/students/*.png
+backend/uploads/detections/*.jpg
+backend/uploads/detections/*.png
+
+# Logs
+*.log
+
+# Face data
+backend/face_data.pkl
+backend/detection_logs.json
+
+# Environment variables
+.env
+.env.local
+
+# Build files
+frontend/build/
+dist/
+*.egg-info/
